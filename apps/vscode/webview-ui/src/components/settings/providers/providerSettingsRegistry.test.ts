@@ -68,6 +68,7 @@ describe("providerSettingsRegistry", () => {
 			["mistral", "Mistral", "https://console.mistral.ai/codestral"],
 			["nebius", "Nebius", "https://auth.tokenfactory.nebius.com/ui/login"],
 			["nousResearch", "NousResearch", undefined],
+			["novita-ai", "NovitaAI", "https://novita.ai/settings/key-management"],
 			["poolside", "Poolside", undefined],
 			["sambanova", "SambaNova", "https://docs.sambanova.ai/cloud/docs/get-started/overview"],
 			["tencent-tokenhub", "Tencent TokenHub", "https://cloud.tencent.com/document/product/1823/130050"],

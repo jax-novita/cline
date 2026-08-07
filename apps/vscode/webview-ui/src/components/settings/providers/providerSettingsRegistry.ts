@@ -103,6 +103,9 @@ const GENERIC_PROVIDER_PRESENTATION_OVERRIDES: Record<string, GenericProviderPre
 	chutes: {
 		signupUrl: "https://chutes.ai/app/api",
 	},
+	"novita-ai": {
+		signupUrl: "https://novita.ai/settings/key-management",
+	},
 	"zai-coding-plan": {},
 }
 
